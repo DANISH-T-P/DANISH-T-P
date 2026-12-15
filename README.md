@@ -68,7 +68,7 @@ final danish = Engineer(
 <div align="center">
 
 ```console
-$ echo "Open to freelance and full-time Flutter / full-stack work. Links are on my profile."
+$ echo "Open to freelance & full-time work"
 ```
 
 </div>
